@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hari Haran | On Strike, Live | B.Com Final Year Portfolio</title>
+<meta name="description" content="Hari Haran: final-year B.Com student at St. Xavier's College, Palayamkottai. Video editor, data nerd, captain material. Currently on strike and looking for higher studies.">
+<meta name="theme-color" content="#13213a">
+<link rel="canonical" href="https://hari-portifolio.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hari Haran | On Strike, Live">
+<meta property="og:description" content="Match day portfolio of a final-year commerce student who edits like a director and bats like every ball is a free hit.">
+<meta property="og:url" content="https://hari-portifolio.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2313213a'/%3E%3Cpath d='M0 46L64 30v10L0 56z' fill='%23c8102e'/%3E%3Ctext x='32' y='40' font-family='Impact,Arial Narrow,sans-serif' font-size='34' fill='%23ffffff' text-anchor='middle'%3EHH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';</script>
+<style>
+:root{
+  --bg:#f4f1e8;--surface:#ffffff;--ink:#13213a;--red:#c8102e;--green:#1f6f3f;
+  --night:#0d1830;--ink2:#3b4863;--line:#d8d3c0;--red-t:#ff6b81;--green-t:#6fd69a;--mist:#e7ebf3;--sand:#d9d3bb;
+  --head:'Anton','Impact','Haettenschweiler','Arial Narrow Bold',sans-serif;
+  --body:'Barlow',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip;scroll-padding-top:72px;scrollbar-color:var(--red) var(--bg)}
+body{
+  font-family:var(--body);font-size:1.0625rem;line-height:1.6;color:var(--ink);background-color:var(--bg);
+  background-image:radial-gradient(rgba(19,33,58,.07) 1px,transparent 1.3px);background-size:16px 16px;
+  overflow-x:clip;
+  cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Ccircle cx='14' cy='14' r='10' fill='%23c8102e' stroke='%23ffffff' stroke-width='2'/%3E%3Cpath d='M6 10q8 4 16 0M6 18q8-4 16 0' fill='none' stroke='%23ffffff' stroke-width='1.4' stroke-dasharray='2 2'/%3E%3C/svg%3E") 14 14,auto;
+}
+a,button,[role=button]{cursor:pointer}
+::-webkit-scrollbar{width:12px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--red);border:3px solid var(--bg)}
+img,svg{display:block;max-width:100%}
+ul,ol{list-style:none;padding:0}
+h1,h2,h3{font-family:var(--head);font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.dark :focus-visible,.nav :focus-visible,.foot :focus-visible{outline-color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skiplink{position:fixed;left:8px;top:-80px;z-index:300;background:#fff;color:var(--ink);padding:12px 18px;font-weight:700;border:3px solid var(--red)}
+.skiplink:focus{top:8px}
+.wrap{width:100%;max-width:1160px;margin-inline:auto;padding-inline:clamp(16px,4vw,32px)}
+.sec{padding:clamp(56px,9vw,112px) 0;position:relative}
+.dark{background:var(--night);color:var(--mist)}
+
+/* ---------- Opening: neon switch-on ---------- */
+.intro{position:fixed;inset:0;z-index:200;background:var(--night);display:grid;place-items:center;text-align:center;padding:24px;animation:introOut .4s ease 2.1s forwards}
+.intro.gone{display:none}
+@keyframes introOut{to{opacity:0;visibility:hidden}}
+.neon{position:relative;display:grid;gap:14px;justify-items:center}
+.neon-sub{font:700 .85rem/1 var(--body);letter-spacing:.32em;text-transform:uppercase;color:var(--green-t);animation:flick 1.6s steps(1,end) .1s both}
+.neon-line{position:relative;display:block;font:400 clamp(2.7rem,13.5vw,8.5rem)/1 var(--head);letter-spacing:.04em;text-transform:uppercase}
+.neon-off{color:#26375c}
+.neon-on{position:absolute;inset:0;color:#fff;text-shadow:0 0 6px #fff,0 0 20px var(--red-t),0 0 44px var(--red),0 0 90px var(--red);animation:flick 1.6s steps(1,end) both}
+@keyframes flick{
+  0%{opacity:0}6%{opacity:1}9%{opacity:.05}15%{opacity:1}19%{opacity:.1}26%{opacity:0}32%{opacity:1}100%{opacity:1}
+}
+.skip{position:absolute;right:16px;bottom:24px;min-height:48px;padding:0 22px;border:2px solid #fff;background:transparent;color:#fff;font:700 .9rem var(--body);letter-spacing:.14em;text-transform:uppercase}
+.skip:hover{background:#fff;color:var(--ink)}
+html:not(.js) .skip{display:none}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;height:56px;background:var(--night);border-bottom:3px solid var(--red);color:#fff}
+.nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 1.35rem/1 var(--head);letter-spacing:.08em;min-height:44px}
+.brand svg{width:34px;height:34px}
+.nav ul{display:none;gap:2px}
+.nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font:700 .8rem var(--body);letter-spacing:.14em;text-transform:uppercase;transition:transform .15s var(--ease)}
+.nav ul a:hover{transform:translateY(-2px);color:var(--red-t)}
+.nav .hi{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;background:var(--red);color:#fff;text-decoration:none;font:700 .8rem var(--body);letter-spacing:.14em;text-transform:uppercase;transition:transform .15s var(--ease)}
+.nav .hi:hover{transform:translateY(-2px)}
+.nav .hi:active{transform:translateY(2px)}
+@media(min-width:900px){.nav ul{display:flex}}
+.prog{position:fixed;left:0;right:0;top:56px;height:4px;background:var(--green-t);z-index:59;transform:scaleX(0);transform-origin:0 50%}
+
+/* ---------- Hero ---------- */
+.hero{--floor:112px;position:relative;isolation:isolate;overflow:hidden;min-height:100svh;background:var(--night);color:#fff;padding:84px 0 calc(var(--floor) + 34vh);display:flex;flex-direction:column}
+.layer{position:absolute;inset:-30px -48px;will-change:transform;pointer-events:none}
+.layer svg{width:100%;height:100%}
+.l-bg{z-index:1}.l-mid{z-index:2}.l-fg{z-index:3}
+.beam{opacity:.55;animation:breathe 5s ease-in-out infinite alternate}
+.b2{animation-delay:-1.5s}.b3{animation-delay:-3s}.b4{animation-delay:-4.2s}
+@keyframes breathe{from{opacity:.38}to{opacity:.8}}
+.tw{animation:tw 2.6s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.15}to{opacity:.85}}
+.batter{position:absolute;left:50%;bottom:calc(var(--floor) + 20px);height:clamp(190px,33vh,360px);transform:translateX(-50%)}
+.batter svg{height:100%;width:auto}
+.hero-in{position:relative;pointer-events:none}
+.live-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;position:relative;z-index:5}
+.live{position:relative;display:inline-flex;align-items:center;gap:9px;background:var(--red);color:#fff;font:400 1.15rem/1 var(--head);letter-spacing:.16em;padding:9px 15px 9px 13px}
+.live i{width:10px;height:10px;border-radius:50%;background:#fff;animation:pulse 1.2s ease-in-out infinite}
+.live::after{content:"";position:absolute;inset:0;border:2px solid var(--red-t);animation:ring 1.6s ease-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.5);opacity:.4}}
+@keyframes ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.45,1.9);opacity:0}}
+.mday{font:700 .78rem var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--mist)}
+.name{position:relative;z-index:5;margin-top:clamp(10px,3vh,26px);font-size:clamp(3.8rem,min(21vw,25vh),14rem);line-height:.86;letter-spacing:-.012em;color:#fff}
+.name span{display:block}
+.name .n2{text-shadow:.05em .05em 0 var(--red)}
+.l3{position:relative;z-index:5;display:grid;max-width:560px;margin-top:clamp(16px,3vh,26px);pointer-events:auto}
+.l3 .tab{justify-self:start;background:var(--red);color:#fff;font:700 .78rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:9px 20px 9px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+.l3 p{background:#fff;color:var(--ink);padding:14px 18px;font-weight:600;font-size:1.05rem;line-height:1.45;border-left:8px solid var(--green)}
+.cta{position:relative;z-index:7;display:flex;flex-wrap:wrap;gap:14px;margin-top:22px;pointer-events:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;font:700 1rem/1 var(--body);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:3px solid var(--ink);background:#fff;color:var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .15s cubic-bezier(.2,.9,.3,1.4)}
+.btn:hover{transform:translate(-2px,-2px)}
+.btn:active{transform:translate(3px,3px)}
+.btn-red{background:var(--red);color:#fff}
+.hero .btn{border-color:#fff;box-shadow:5px 5px 0 rgba(0,0,0,.55)}
+.hero .btn-red{background:var(--red);color:#fff}
+.hero .btn-ghost{background:#fff;color:var(--ink)}
+.slash{position:absolute;z-index:4;right:-30px;top:96px;width:46%;height:12px;background:var(--red);transform:skewX(-35deg);opacity:.9}
+.slash+.slash{top:116px;width:30%;background:var(--green);opacity:.95}
+.wall{position:absolute;left:0;right:0;top:0;bottom:var(--floor);z-index:6;pointer-events:none}
+.sticker{position:absolute;left:0;top:0;width:clamp(68px,17vw,104px);aspect-ratio:1;pointer-events:auto;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;will-change:transform}
+html:not(.js) .sticker{left:calc(var(--x)*1%);top:calc(var(--y)*1%)}
+.sticker.held{cursor:grabbing}
+.sticker:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.sticker-in{width:100%;height:100%;background:#fff;border:3px solid var(--ink);border-radius:22%;box-shadow:4px 4px 0 var(--red);display:grid;place-items:center;transition:transform .2s cubic-bezier(.2,1.6,.4,1)}
+.sticker:nth-child(even) .sticker-in{box-shadow:4px 4px 0 var(--green)}
+.sticker svg{width:72%;height:72%;pointer-events:none}
+.sticker.held .sticker-in{transform:scale(1.14) rotate(-5deg)}
+.hint{position:absolute;z-index:7;right:12px;bottom:calc(var(--floor) + 10px);background:var(--night);color:#fff;border:2px solid var(--green-t);padding:7px 12px;font:700 .72rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;pointer-events:none}
+.bug{position:absolute;left:0;right:0;bottom:0;z-index:8;display:flex;flex-wrap:wrap;background:#fff;color:var(--ink);border-top:4px solid var(--red)}
+.bug>div{flex:1 1 45%;padding:8px 14px;display:flex;flex-direction:column;justify-content:center;min-height:52px}
+.bug b{font:400 1.3rem/1 var(--head);letter-spacing:.06em}
+.bug small{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.25}
+.bug .team{background:var(--red);color:#fff;flex-direction:row;align-items:center;gap:10px}
+.bug .team b{font-size:1.9rem}
+.bug .team small{max-width:9ch}
+.bug .grn{background:var(--green);color:#fff}
+.js .name span{opacity:0;transform:translateX(-46px) skewX(-10deg)}
+.js .l3{transform:translateX(-112%)}
+.js .cta{opacity:0;transform:translateY(16px)}
+.js .bug{transform:translateY(100%)}
+.js .go .name span{opacity:1;transform:none;transition:opacity .4s ease,transform .55s var(--ease)}
+.js .go .name .n2{transition-delay:.12s}
+.js .go .l3{transform:none;transition:transform .6s var(--ease) .4s}
+.js .go .cta{opacity:1;transform:none;transition:opacity .4s ease .8s,transform .5s var(--ease) .8s}
+.js .go .bug{transform:none;transition:transform .6s var(--ease) .6s}
+@media(min-width:620px){.bug>div{flex:1 1 0}.hero{--floor:64px}}
+@media(min-width:900px){
+  .hero{padding-bottom:calc(var(--floor) + 48px)}
+  .batter{left:60%;height:min(72vh,640px)}
+  .slash{top:100px}
+}
+
+/* ---------- Titles, wipes, reveals ---------- */
+.st{margin-bottom:clamp(28px,5vw,52px)}
+.kick{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font:700 .78rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;padding:10px 22px 10px 14px;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+.kick svg{width:18px;height:18px;fill:currentColor}
+.st.g .kick{background:var(--green)}
+.st h2{display:block;margin-top:14px;font-size:clamp(2.9rem,10vw,6.6rem);max-width:12ch}
+.st h2::after{content:"";display:block;width:min(100%,420px);height:10px;margin-top:12px;background:repeating-linear-gradient(115deg,var(--red) 0 14px,transparent 14px 22px)}
+.st.g h2::after{background:repeating-linear-gradient(115deg,var(--green) 0 14px,transparent 14px 22px)}
+.dark .st h2{color:#fff}
+.lead{max-width:60ch;font-size:1.15rem;color:var(--ink2)}
+.dark .lead{color:var(--mist)}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:calc(var(--d,0)*70ms)}
+.js .rv.in{opacity:1;transform:none}
+.wipe{height:58px;background:var(--ink);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.wipe::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.07) 0 12px,transparent 12px 24px)}
+.wipe span{position:relative;display:flex;align-items:center;gap:12px;font:400 1.05rem/1 var(--head);letter-spacing:.3em;color:#fff;text-transform:uppercase}
+.wipe svg{width:16px;height:16px;fill:var(--red-t)}
+.wipe b{position:absolute;inset:0 -10%;background:var(--red);transform:translateX(-110%) skewX(-20deg)}
+.js .wipe.in b{animation:wipe .9s cubic-bezier(.7,0,.2,1) both}
+@keyframes wipe{0%{transform:translateX(-110%) skewX(-20deg)}100%{transform:translateX(110%) skewX(-20deg)}}
+
+/* ---------- About ---------- */
+.profile{display:grid;gap:32px}
+.pcard{background:#fff;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--green);position:relative;max-width:380px;width:100%}
+.pcard svg{width:100%;height:auto}
+.pbar{background:var(--red);color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pbar b{font:400 1.7rem/1 var(--head);letter-spacing:.04em;text-transform:uppercase}
+.pbar small{font:700 .72rem var(--body);letter-spacing:.14em;text-transform:uppercase}
+.bio p{font-size:1.15rem;margin-bottom:14px;max-width:62ch}
+.stats{background:#fff;border:3px solid var(--ink);margin:22px 0}
+.stats div{display:grid;grid-template-columns:1fr;gap:2px;padding:12px 16px;border-top:2px dashed var(--line)}
+.stats div:first-child{border-top:0}
+.stats dt{font:700 .75rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.stats dd{font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tile{background:#fff;border:3px solid var(--ink);padding:14px 14px 12px;transition:transform .18s var(--ease)}
+.tile:hover{transform:translateY(-4px) rotate(-.6deg)}
+.tile b{display:block;font:400 clamp(3rem,10vw,4.4rem)/.9 var(--head);color:var(--red)}
+.tile span{font-weight:600;font-size:.95rem;line-height:1.3;display:block;margin-top:4px}
+@media(min-width:700px){.stats div{grid-template-columns:170px 1fr;gap:16px}}
+@media(min-width:860px){.profile{grid-template-columns:380px 1fr;gap:56px;align-items:start}.tiles{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- Skills ---------- */
+.sk{display:grid;gap:36px}
+.wheel-wrap{width:100%;max-width:470px;margin-inline:auto}
+.wheel{width:100%;height:auto;overflow:visible}
+.wheel .shot{transform-origin:200px 200px}
+.wheel .shot line{stroke:#fff;stroke-width:4.5;stroke-linecap:round}
+.wheel .mk{transition:opacity .4s ease}
+.js .wheel .shot{transform:scaleX(0)}
+.js .wheel .mk{opacity:0}
+.js .wheel.in .shot{transform:scaleX(1);transition:transform .7s var(--ease);transition-delay:calc(var(--i)*.14s)}
+.js .wheel.in .mk{opacity:1;transition-delay:calc(var(--i)*.14s + .5s)}
+.wheel .shot.hl line{stroke:var(--red-t);stroke-width:7}
+.grp{background:#fff;border:3px solid var(--ink);margin-bottom:18px;box-shadow:6px 6px 0 var(--ink)}
+.grp h3{font-size:1.35rem;letter-spacing:.06em;padding:10px 16px;color:#fff;background:var(--green)}
+.grp.r h3{background:var(--red)}.grp.n h3{background:var(--ink)}
+.grp li{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:14px 16px;border-top:2px dashed var(--line);transition:transform .16s var(--ease)}
+.grp li:hover{transform:translateX(6px)}
+.num{width:38px;height:38px;border-radius:50%;border:3px solid var(--red);background:#fff;font:400 1.15rem/32px var(--head);text-align:center}
+.grp li b{display:block;font:400 1.45rem/1.05 var(--head);text-transform:uppercase;letter-spacing:.02em}
+.shotname{display:block;font:700 .74rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin:3px 0 4px}
+.grp p{color:var(--ink2);line-height:1.45}
+@media(min-width:900px){.sk{grid-template-columns:minmax(0,470px) 1fr;gap:64px;align-items:center}}
+
+/* ---------- Projects ---------- */
+.grid3{display:grid;gap:24px}
+@media(min-width:700px){.grid3{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.grid3>li{display:flex}
+.card{background:#fff;border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink);width:100%;display:flex;flex-direction:column;transition:transform .18s var(--ease)}
+.card:hover{transform:translate(-3px,-6px) rotate(-.4deg)}
+.card:active{transform:translate(2px,2px)}
+.ptop{background:var(--ink);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 16px}
+.ptop span{display:flex;align-items:center;gap:8px;font:700 .75rem var(--body);letter-spacing:.18em;text-transform:uppercase}
+.ptop svg{width:16px;height:16px;fill:var(--red-t)}
+.ptop b{font:400 2.6rem/1 var(--head);color:var(--green-t)}
+.pbody{padding:18px 18px 8px;flex:1}
+.pbody h3{font-size:1.9rem;margin-bottom:12px}
+.pbody dt{font:700 .72rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-top:12px}
+.pbody dd{color:var(--ink);line-height:1.5}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:10px 18px 16px}
+.chips li{border:2px solid var(--ink);padding:4px 10px;font:700 .78rem var(--body);letter-spacing:.06em}
+.result{background:var(--green);color:#fff;padding:12px 18px;font:700 .95rem/1.3 var(--body)}
+.result span{display:block;font:400 .8rem var(--head);letter-spacing:.22em;text-transform:uppercase;opacity:.95}
+.links{display:flex;flex-wrap:wrap;border-top:3px solid var(--ink)}
+.links a{flex:1 1 50%;display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 10px;font:700 .8rem var(--body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;background:#fff;transition:transform .12s ease}
+.links a+a{border-left:3px solid var(--ink)}
+.links a:hover{background:var(--bg);color:var(--red)}
+.links a:active{transform:translateY(2px)}
+
+/* ---------- Journey ---------- */
+.gcard{background:#fff;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--red);padding:16px 12px 10px;position:relative}
+.gcard figcaption{font:700 .75rem var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);padding:0 6px 8px}
+.graph{width:100%;height:auto}
+.graph .cover{transform-origin:100% 50%}
+.js .gcard.in .cover{transform:translateX(101%);transition:transform 1.5s cubic-bezier(.65,0,.25,1) .2s}
+.tl{position:relative;margin-top:44px}
+.tl::before{content:"";position:absolute;left:24px;top:0;bottom:0;width:4px;background:repeating-linear-gradient(var(--red) 0 10px,transparent 10px 18px)}
+.tl>li{position:relative;padding-left:72px;margin-bottom:22px}
+.dot{position:absolute;left:0;top:0;width:52px;height:52px;background:var(--ink);color:#fff;display:grid;place-items:center;font:400 1.25rem/1 var(--head);letter-spacing:.04em;border:3px solid var(--bg)}
+.dot.rd{background:var(--red)}.dot.gr{background:var(--green)}
+.entry{background:#fff;border:3px solid var(--ink);padding:16px 18px;transition:transform .18s var(--ease)}
+.entry:hover{transform:translateX(6px)}
+.tag{display:inline-block;color:#fff;background:var(--ink);font:700 .72rem/1 var(--body);letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;margin-bottom:8px}
+.t-int{background:var(--green)}.t-ach{background:var(--red)}
+.entry h3{font-size:1.65rem;margin-bottom:6px}
+.entry p{color:var(--ink2);max-width:62ch}
+.entry .when{display:block;font:700 .75rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:4px}
+@media(min-width:860px){.tl{max-width:860px}}
+
+/* ---------- Beyond code ---------- */
+.tea{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tea>li:last-child:nth-child(odd){grid-column:1/-1}
+@media(min-width:700px){.tea{grid-template-columns:repeat(3,1fr)}.tea>li:last-child:nth-child(odd){grid-column:auto}}
+@media(min-width:1040px){.tea{grid-template-columns:repeat(5,1fr)}}
+.tea>li{display:flex}
+.tcard{background:#fff;border:3px solid var(--ink);padding:18px 16px;width:100%;transition:transform .18s var(--ease)}
+.tcard:hover{transform:translateY(-8px) rotate(-1.2deg)}
+.tcard:active{transform:translateY(2px)}
+.tcard svg{width:68px;height:68px;margin-bottom:10px}
+.tcard h3{font-size:1.7rem;margin-bottom:6px}
+.tcard p{color:var(--ink2);font-size:.98rem;line-height:1.45}
+.stripe-bg{background:repeating-linear-gradient(0deg,rgba(31,111,63,.07) 0 48px,transparent 48px 96px)}
+
+/* ---------- Contact ---------- */
+.contact{overflow:hidden;isolation:isolate}
+.cone{position:absolute;top:0;width:70%;height:100%;z-index:-1;background:linear-gradient(to bottom,rgba(255,255,255,.2),rgba(255,255,255,0) 85%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);animation:breathe 5s ease-in-out infinite alternate}
+.cone.a{left:-18%}.cone.b{right:-18%;animation-delay:-2.5s}
+.cgrid{display:grid;gap:40px;align-items:center}
+.pad-wrap{text-align:center}
+.paddle{display:block;width:min(270px,72vw);margin-inline:auto;background:none;border:0;padding:6px;min-height:44px}
+.paddle-svg{width:100%;height:auto;transform-origin:50% 100%;transition:transform .35s cubic-bezier(.2,1.5,.4,1)}
+.paddle:hover .paddle-svg{transform:translateY(-8px) rotate(-3deg)}
+.paddle:active .paddle-svg{transform:translateY(4px) scale(.98)}
+.paddle.raised .paddle-svg{transform:translateY(-26px) rotate(-7deg) scale(1.04)}
+.stamp{transform-origin:130px 120px;transform:rotate(-14deg) scale(1.8);opacity:0}
+.paddle.raised .stamp{transform:rotate(-14deg) scale(1);opacity:1;transition:transform .35s cubic-bezier(.2,1.6,.4,1) .12s,opacity .2s ease .12s}
+.bid{min-height:3.2em;margin-top:14px;font-weight:600;color:var(--mist)}
+.clinks{display:grid;gap:14px;margin-top:26px}
+.clink{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:6px 18px;min-height:64px;padding:12px 18px;background:#fff;color:var(--ink);text-decoration:none;border:3px solid #fff;box-shadow:6px 6px 0 var(--red);transition:transform .15s cubic-bezier(.2,.9,.3,1.4)}
+.clink:nth-child(2){box-shadow:6px 6px 0 var(--green)}
+.clink:hover{transform:translate(-3px,-3px)}
+.clink:active{transform:translate(3px,3px)}
+.clink small{font:700 .72rem var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.clink b{font:400 1.3rem/1.15 var(--head);letter-spacing:.03em;text-transform:uppercase;overflow-wrap:anywhere}
+@media(min-width:900px){.cgrid{grid-template-columns:minmax(0,340px) 1fr;gap:72px}}
+
+/* ---------- Footer ---------- */
+.foot{background:#08101f;color:var(--mist);padding:clamp(40px,7vw,72px) 0 28px;border-top:6px solid var(--red)}
+.foot .big{font:400 clamp(3rem,15vw,9rem)/.9 var(--head);text-transform:uppercase;color:#08101f;-webkit-text-stroke:2px var(--mist);letter-spacing:.01em}
+.foot ul{display:flex;flex-wrap:wrap;gap:4px 8px;margin:24px 0}
+.foot ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font:700 .8rem var(--body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.foot ul a:hover{color:var(--red-t)}
+.lost{border:2px dashed var(--green-t);padding:14px 18px;max-width:640px;font-weight:500}
+.lost a{color:var(--green-t);font-weight:700}
+.fine{margin-top:22px;font-size:.9rem;color:#b9c2d6}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .intro{display:none}
+  .js .rv,.js .name span,.js .cta{opacity:1;transform:none}
+  .js .l3,.js .bug{transform:none}
+  .js .wheel .shot{transform:scaleX(1)}.js .wheel .mk{opacity:1}
+  .cover{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skiplink" href="#main">Skip to content</a>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="s-dance" viewBox="0 0 64 64"><circle cx="36" cy="11" r="6.5" fill="#13213a"/><path d="M35 19L32 38M34 24L17 14M34 24L51 30M32 38L21 56M32 38L47 46L52 58" fill="none" stroke="#c8102e" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="s-cricket" viewBox="0 0 64 64"><g transform="rotate(35 26 30)"><rect x="21" y="4" width="10" height="34" rx="3" fill="#fff" stroke="#13213a" stroke-width="3"/><rect x="24" y="38" width="4" height="16" rx="2" fill="#13213a"/></g><circle cx="46" cy="47" r="10" fill="#c8102e"/><path d="M38 44q8 3.5 16 0M38 50q8-3.5 16 0" stroke="#fff" stroke-width="1.7" fill="none" stroke-dasharray="2.5 2"/></symbol>
+    <symbol id="s-music" viewBox="0 0 64 64"><path d="M12 38V32a20 20 0 0 1 40 0v6" fill="none" stroke="#13213a" stroke-width="5" stroke-linecap="round"/><rect x="7" y="36" width="13" height="19" rx="5" fill="#c8102e"/><rect x="44" y="36" width="13" height="19" rx="5" fill="#c8102e"/><path d="M30 44V28l10-3v14" stroke="#1f6f3f" stroke-width="3.5" fill="none" stroke-linejoin="round"/><circle cx="27.5" cy="45" r="3.8" fill="#1f6f3f"/><circle cx="37.5" cy="40" r="3.8" fill="#1f6f3f"/></symbol>
+    <symbol id="s-game" viewBox="0 0 64 64"><path d="M16 20h32a10 10 0 0 1 10 10l2 14a6 6 0 0 1-10 4l-6-8H20l-6 8a6 6 0 0 1-10-4l2-14a10 10 0 0 1 10-10z" fill="#13213a"/><path d="M20 28v10M15 33h10" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/><circle cx="44" cy="30" r="3.4" fill="#ff6b81"/><circle cx="50" cy="36" r="3.4" fill="#6fd69a"/></symbol>
+    <symbol id="s-travel" viewBox="0 0 64 64"><path d="M6 30L58 8L44 56L30 38Z" fill="#fff"/><path d="M30 38L58 8L44 56Z" fill="#c8102e"/><path d="M6 30L58 8L44 56L30 38ZM30 38L58 8M30 38L28 53L37 45" fill="none" stroke="#13213a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="s-video" viewBox="0 0 64 64"><rect x="8" y="26" width="48" height="29" rx="3" fill="#13213a"/><g transform="rotate(-14 8 26)"><rect x="8" y="14" width="48" height="12" rx="2" fill="#fff" stroke="#13213a" stroke-width="2.5"/><path d="M17 14l-6 12M29 14l-6 12M41 14l-6 12M53 14l-6 12" stroke="#c8102e" stroke-width="5"/></g><path d="M28 34v14l12-7z" fill="#fff"/></symbol>
+    <symbol id="i-profile" viewBox="0 0 32 32"><circle cx="16" cy="10" r="6"/><path d="M4 29c0-8 6-12 12-12s12 4 12 12z"/></symbol>
+    <symbol id="i-wheel" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="3"/><path d="M16 4v24M4 16h24M7.5 7.5l17 17M24.5 7.5l-17 17" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+    <symbol id="i-play" viewBox="0 0 32 32"><path d="M8 4l20 12L8 28z"/></symbol>
+    <symbol id="i-graph" viewBox="0 0 32 32"><path d="M3 27L12 16l6 5L29 5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 32 32"><path d="M5 8h18v9a9 9 0 0 1-18 0zM23 10h3a4 4 0 0 1 0 8h-3M4 29h22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-paddle" viewBox="0 0 32 32"><rect x="5" y="2" width="22" height="17" rx="3"/><rect x="14" y="19" width="4" height="11"/></symbol>
+  </defs>
+</svg>
+
+<!-- 1. OPENING: neon switch-on -->
+<div class="intro" id="intro">
+  <div class="neon" aria-hidden="true">
+    <span class="neon-sub">Match day &middot; floodlights on</span>
+    <span class="neon-line"><span class="neon-off">Hari Haran</span><span class="neon-on">Hari Haran</span></span>
+  </div>
+  <button class="skip" id="skip" type="button">Skip intro</button>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Hari Haran, back to top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" fill="#c8102e"/><path d="M0 48L64 28v10L0 58z" fill="#fff" opacity=".9"/><text x="32" y="42" font-family="Anton,Impact,sans-serif" font-size="30" fill="#13213a" text-anchor="middle" stroke="#fff" stroke-width="1">HH</text></svg>
+      <span>HARI HARAN</span>
+    </a>
+    <nav aria-label="Main"><ul>
+      <li><a href="#about">Profile</a></li>
+      <li><a href="#skills">Wagon wheel</a></li>
+      <li><a href="#work">Highlights</a></li>
+      <li><a href="#journey">Career</a></li>
+      <li><a href="#beyond">Tea break</a></li>
+    </ul></nav>
+    <a class="hi" href="#contact">Sign me</a>
+  </div>
+</header>
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<main id="main">
+
+<!-- 2. HERO -->
+<section class="hero dark" id="top" aria-label="Introduction">
+  <div class="layer l-bg" data-depth="0.35" aria-hidden="true">
+    <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060d1f"/><stop offset=".55" stop-color="#13213a"/><stop offset="1" stop-color="#1d3358"/></linearGradient>
+        <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".34"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <radialGradient id="flare"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+        <g id="tower">
+          <circle r="76" fill="url(#flare)" opacity=".55"/>
+          <rect x="-6" y="22" width="12" height="270" fill="#0a1226"/>
+          <rect x="-44" y="-24" width="88" height="48" fill="#0a1226" stroke="#2c4268" stroke-width="3"/>
+          <g fill="#fff"><circle cx="-28" cy="-10" r="7"/><circle cx="0" cy="-10" r="7"/><circle cx="28" cy="-10" r="7"/><circle cx="-28" cy="9" r="7"/><circle cx="0" cy="9" r="7"/><circle cx="28" cy="9" r="7"/></g>
+        </g>
+      </defs>
+      <rect width="1200" height="800" fill="url(#sky)"/>
+      <polygon class="beam" points="140,150 -200,800 560,800" fill="url(#beam)"/>
+      <polygon class="beam b2" points="1060,150 640,800 1400,800" fill="url(#beam)"/>
+      <polygon class="beam b3" points="430,170 220,800 760,800" fill="url(#beam)"/>
+      <polygon class="beam b4" points="770,170 440,800 980,800" fill="url(#beam)"/>
+      <path d="M0 440Q300 350 600 335T1200 440V620H0Z" fill="#0a1226"/>
+      <path d="M0 470Q300 385 600 372T1200 470M0 505Q300 425 600 412T1200 505M0 540Q300 465 600 452T1200 540" fill="none" stroke="#1d3358" stroke-width="2"/>
+      <g id="bokeh"></g>
+      <use href="#tower" transform="translate(140 150)"/>
+      <use href="#tower" transform="translate(1060 150)"/>
+      <use href="#tower" transform="translate(430 175) scale(.75)"/>
+      <use href="#tower" transform="translate(770 175) scale(.75)"/>
+    </svg>
+  </div>
+  <div class="layer l-mid" data-depth="0.7" aria-hidden="true">
+    <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice">
+      <ellipse cx="600" cy="800" rx="1000" ry="330" fill="#17583a"/>
+      <ellipse cx="600" cy="800" rx="790" ry="260" fill="none" stroke="#1d6a45" stroke-width="44"/>
+      <ellipse cx="600" cy="800" rx="560" ry="190" fill="none" stroke="#1d6a45" stroke-width="44"/>
+      <ellipse cx="600" cy="800" rx="1000" ry="330" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3" stroke-dasharray="4 11"/>
+      <polygon points="556,505 644,505 790,800 410,800" fill="#d9d3bb" opacity=".94"/>
+      <path d="M548 525H652M470 700H730M520 790" stroke="#fff" stroke-width="3" opacity=".85"/>
+      <g fill="#fff"><rect x="586" y="474" width="5" height="34"/><rect x="597.500" y="474" width="5" height="34"/><rect x="609" y="474" width="5" height="34"/></g>
+      <path d="M586 474h10M598 474h10" stroke="#c8102e" stroke-width="3"/>
+    </svg>
+  </div>
+  <div class="layer l-fg" data-depth="1.1" aria-hidden="true">
+    <div class="batter">
+      <svg viewBox="0 0 220 320" aria-hidden="true">
+        <defs>
+          <path id="lg1" d="M108 170L92 232L84 294"/>
+          <path id="lg2" d="M118 172L132 234L142 294"/>
+          <path id="torso" d="M120 98L110 168"/>
+          <path id="arm" d="M116 100L96 130L78 150"/>
+          <path id="hdl" d="M78 150L64 232"/>
+          <path id="blade" d="M62 236L52 290"/>
+        </defs>
+        <ellipse cx="110" cy="306" rx="78" ry="9" fill="#000" opacity=".4"/>
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <use href="#lg2" stroke="#13213a" stroke-width="26"/><use href="#lg2" stroke="#f4f1e8" stroke-width="19"/>
+          <use href="#lg1" stroke="#13213a" stroke-width="26"/><use href="#lg1" stroke="#fff" stroke-width="19"/>
+          <use href="#torso" stroke="#13213a" stroke-width="44"/><use href="#torso" stroke="#f4f1e8" stroke-width="37"/>
+          <use href="#blade" stroke="#13213a" stroke-width="30"/><use href="#blade" stroke="#f4f1e8" stroke-width="23"/>
+          <use href="#hdl" stroke="#13213a" stroke-width="11"/><use href="#hdl" stroke="#c8102e" stroke-width="6"/>
+          <use href="#arm" stroke="#13213a" stroke-width="19"/><use href="#arm" stroke="#fff" stroke-width="13"/>
+        </g>
+        <ellipse cx="84" cy="296" rx="15" ry="7" fill="#13213a"/><ellipse cx="144" cy="296" rx="15" ry="7" fill="#13213a"/>
+        <circle cx="78" cy="150" r="10" fill="#c8102e" stroke="#13213a" stroke-width="3"/>
+        <path d="M98 190h24M96 205h24" stroke="#13213a" stroke-width="3" opacity=".4"/>
+        <circle cx="122" cy="66" r="21" fill="#13213a"/>
+        <path d="M104 62Q122 40 142 62" fill="none" stroke="#c8102e" stroke-width="7" stroke-linecap="round"/>
+        <path d="M104 70l-12 8h12zM100 66h8M100 74h8M104 80h6" stroke="#fff" stroke-width="2.2" fill="none"/>
+        <path d="M124 100l30 6" stroke="#13213a" stroke-width="3"/>
+      </svg>
+    </div>
+  </div>
+  <i class="slash" aria-hidden="true"></i><i class="slash" aria-hidden="true"></i>
+
+  <div class="hero-in wrap">
+    <p class="live-row"><span class="live"><i aria-hidden="true"></i>LIVE</span><span class="mday">Match day &middot; floodlights on &middot; you're on strike</span></p>
+    <h1 class="name"><span class="n1">Hari</span> <span class="n2">Haran</span></h1>
+    <div class="l3">
+      <span class="tab">Now batting &middot; B.Com final year</span>
+      <!-- EDIT: sample -->
+      <p>The commerce student who edits like a director, counts like an auditor and bats like every ball is a free hit.</p>
+    </div>
+    <div class="cta">
+      <a class="btn btn-red" href="#work">See my work</a>
+      <a class="btn btn-ghost" href="#contact">Say hi</a>
+    </div>
+  </div>
+
+  <div class="wall" id="wall">
+    <div class="sticker" style="--x:68;--y:8" data-x="68" data-y="8" data-r="-8" role="button" tabindex="0" aria-label="Dance sticker. Drag to throw it, arrow keys to nudge, Enter to toss."><div class="sticker-in"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-dance"/></svg></div></div>
+    <div class="sticker" style="--x:77;--y:30" data-x="77" data-y="30" data-r="9" role="button" tabindex="0" aria-label="Travel sticker. Drag to throw it, arrow keys to nudge, Enter to toss."><div class="sticker-in"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-travel"/></svg></div></div>
+    <div class="sticker" style="--x:4;--y:56" data-x="4" data-y="56" data-r="-6" role="button" tabindex="0" aria-label="Video editing sticker. Drag to throw it, arrow keys to nudge, Enter to toss."><div class="sticker-in"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-video"/></svg></div></div>
+    <div class="sticker" style="--x:22;--y:76" data-x="22" data-y="76" data-r="8" role="button" tabindex="0" aria-label="Cricket sticker. Drag to throw it, arrow keys to nudge, Enter to toss."><div class="sticker-in"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-cricket"/></svg></div></div>
+    <div class="sticker" style="--x:72;--y:58" data-x="72" data-y="58" data-r="6" role="button" tabindex="0" aria-label="Music sticker. Drag to throw it, arrow keys to nudge, Enter to toss."><div class="sticker-in"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-music"/></svg></div></div>
+    <div class="sticker" style="--x:44;--y:82" data-x="44" data-y="82" data-r="-10" role="button" tabindex="0" aria-label="Gaming sticker. Drag to throw it, arrow keys to nudge, Enter to toss."><div class="sticker-in"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-game"/></svg></div></div>
+  </div>
+  <p class="hint" aria-hidden="true">Drag &amp; throw the stickers</p>
+
+  <div class="bug" role="group" aria-label="Score bug">
+    <div class="team"><b>SXC</b><small>St. Xavier's</small></div>
+    <div><b>HARI*</b><small>B.Com &middot; Final year</small></div>
+    <div class="grn"><b>TARGET</b><small>Higher studies</small></div>
+    <div><b>FORM</b><small>Energetic &middot; Funny &middot; Bold</small></div>
+  </div>
+</section>
+
+<div class="wipe" aria-hidden="true"><b></b><span><svg viewBox="0 0 32 32"><use href="#i-play"/></svg>Instant replay &middot; player profile</span></div>
+
+<!-- 3. ABOUT -->
+<section class="sec" id="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <header class="st rv"><span class="kick"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-profile"/></svg>Graphic 01 &middot; Player profile</span><h2 id="about-h">Meet the player</h2></header>
+    <div class="profile">
+      <div class="pcard rv">
+        <svg viewBox="0 0 340 340" role="img" aria-label="Monogram HH under floodlights">
+          <rect width="340" height="340" fill="#13213a"/>
+          <polygon points="60,0 -40,340 160,340" fill="#fff" opacity=".1"/>
+          <polygon points="280,0 180,340 380,340" fill="#fff" opacity=".1"/>
+          <path d="M0 250L340 170V215L0 295z" fill="#c8102e"/>
+          <path d="M0 296L340 216V224L0 304z" fill="#fff" opacity=".85"/>
+          <text x="174" y="246" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="200" fill="#c8102e" letter-spacing="4">HH</text>
+          <text x="168" y="240" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="200" fill="#f4f1e8" letter-spacing="4">HH</text>
+          <rect y="310" width="340" height="30" fill="#1f6f3f"/>
+          <path d="M0 322H340" stroke="#fff" stroke-width="3" stroke-dasharray="14 10"/>
+        </svg>
+        <div class="pbar"><b>Hari Haran</b><small>All-rounder</small></div>
+      </div>
+      <div class="bio rv" style="--d:1">
+        <p>Hari is a final-year B.Com student who treats a syllabus like a run chase: study the target, spot the gaps, then go bold. Numbers by day, video edits by night, dance floor whenever the music allows.</p>
+        <p>Friends describe him in three words: <strong>energetic, funny, bold</strong>. A fourth word is still under review by the third umpire.</p>
+        <dl class="stats">
+          <div><dt>Role</dt><dd>Commerce all-rounder: numbers, cameras and crowds</dd></div>
+          <div><dt>Style</dt><dd>Bold at the crease, funny at the mic, energetic everywhere in between</dd></div>
+          <div><dt>Home ground</dt><dd>St. Xavier's College (Autonomous), Palayamkottai, Tirunelveli</dd></div>
+          <div><dt>Current form</dt><dd>Final-year B.Com, in the middle overs and hitting the gaps</dd></div>
+          <div><dt>Kit bag</dt><dd>Video editing, Leadership, Android, Data analysis, Canva</dd></div>
+          <div><dt>Next fixture</dt><dd>Higher studies. Selectors, please take notes.</dd></div>
+        </dl>
+        <div class="tiles">
+          <div class="tile"><b>05</b><span>skills in the kit bag</span></div>
+          <div class="tile"><b>03</b><span>words friends use for him</span></div>
+          <div class="tile"><b>01</b><span>internship under the belt</span></div>
+          <div class="tile"><b>FY</b><span>final year, final push</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wipe" aria-hidden="true"><b></b><span><svg viewBox="0 0 32 32"><use href="#i-play"/></svg>Instant replay &middot; wagon wheel</span></div>
+
+<!-- 4. SKILLS -->
+<section class="sec stripe-bg" id="skills" aria-labelledby="sk-h">
+  <div class="wrap">
+    <header class="st g rv"><span class="kick"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wheel"/></svg>Graphic 02 &middot; Wagon wheel</span><h2 id="sk-h">Every shot has a line</h2></header>
+    <p class="lead rv">Five skills, five scoring zones, zero dot balls. Hover or focus a skill and watch its shot light up on the wheel.</p>
+    <div class="sk" style="margin-top:36px">
+      <div class="wheel-wrap rv">
+        <svg class="wheel" id="wheel" viewBox="0 0 400 400" role="img" aria-label="Wagon wheel graphic with five shot lines, one for each skill: video editing, leadership, data analysis, Android and Canva">
+          <circle cx="200" cy="200" r="190" fill="#1f6f3f"/>
+          <circle cx="200" cy="200" r="160" fill="none" stroke="#26804a" stroke-width="36"/>
+          <circle cx="200" cy="200" r="88" fill="none" stroke="#26804a" stroke-width="36"/>
+          <circle cx="200" cy="200" r="190" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round"/>
+          <circle cx="200" cy="200" r="104" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-dasharray="10 8"/>
+          <rect x="187" y="140" width="26" height="120" fill="#d9d3bb"/>
+          <path d="M183 156h34M183 244h34" stroke="#13213a" stroke-width="2"/>
+          <g transform="rotate(-35 200 200)"><g class="shot" data-k="1" style="--i:0"><line x1="200" y1="200" x2="350" y2="200"/></g></g>
+          <g transform="rotate(15 200 200)"><g class="shot" data-k="2" style="--i:1"><line x1="200" y1="200" x2="350" y2="200"/></g></g>
+          <g transform="rotate(75 200 200)"><g class="shot" data-k="3" style="--i:2"><line x1="200" y1="200" x2="350" y2="200"/></g></g>
+          <g transform="rotate(150 200 200)"><g class="shot" data-k="4" style="--i:3"><line x1="200" y1="200" x2="350" y2="200"/></g></g>
+          <g transform="rotate(215 200 200)"><g class="shot" data-k="5" style="--i:4"><line x1="200" y1="200" x2="350" y2="200"/></g></g>
+          <g font-family="Anton,Impact,sans-serif" font-size="19" text-anchor="middle" fill="#13213a">
+            <g class="mk" style="--i:0"><circle cx="322.9" cy="114" r="17" fill="#fff" stroke="#c8102e" stroke-width="3"/><text x="322.9" y="121">1</text></g>
+            <g class="mk" style="--i:1"><circle cx="344.9" cy="238.8" r="17" fill="#fff" stroke="#c8102e" stroke-width="3"/><text x="344.9" y="245.800">2</text></g>
+            <g class="mk" style="--i:2"><circle cx="238.8" cy="344.9" r="17" fill="#fff" stroke="#c8102e" stroke-width="3"/><text x="238.8" y="351.900">3</text></g>
+            <g class="mk" style="--i:3"><circle cx="70.1" cy="275" r="17" fill="#fff" stroke="#c8102e" stroke-width="3"/><text x="70.1" y="282">4</text></g>
+            <g class="mk" style="--i:4"><circle cx="77.1" cy="114" r="17" fill="#fff" stroke="#c8102e" stroke-width="3"/><text x="77.1" y="121">5</text></g>
+          </g>
+          <circle cx="200" cy="200" r="7" fill="#fff" stroke="#13213a" stroke-width="2"/>
+        </svg>
+      </div>
+      <div>
+        <section class="grp rv" aria-label="Creative skills"><h3>Creative play</h3><ul>
+          <li data-k="1" tabindex="0"><span class="num" aria-hidden="true">1</span><div><b>Video editing</b><span class="shotname">The cover drive</span><p>Cuts so clean the timeline sends a thank-you note.</p></div></li>
+          <li data-k="5" tabindex="0"><span class="num" aria-hidden="true">5</span><div><b>Canva</b><span class="shotname">The late cut</span><p>Posters, reels and thumbnails that look designed, not just decorated.</p></div></li>
+        </ul></section>
+        <section class="grp r rv" style="--d:1" aria-label="Leadership"><h3>Captain's calls</h3><ul>
+          <li data-k="2" tabindex="0"><span class="num" aria-hidden="true">2</span><div><b>Leadership</b><span class="shotname">The captain's pull</span><p>Gets a team moving without needing a whistle. Occasionally uses one anyway.</p></div></li>
+        </ul></section>
+        <section class="grp n rv" style="--d:2" aria-label="Tech and numbers"><h3>Tech &amp; numbers</h3><ul>
+          <li data-k="3" tabindex="0"><span class="num" aria-hidden="true">3</span><div><b>Data analysis</b><span class="shotname">The straight drive</span><p>Finds the pattern in the pile, then tells you what it means. No fuss, right down the ground.</p></div></li>
+          <li data-k="4" tabindex="0"><span class="num" aria-hidden="true">4</span><div><b>Android</b><span class="shotname">The reverse sweep</span><p>Builds for the phone in your pocket, because that's where everyone actually lives.</p></div></li>
+        </ul></section>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wipe" aria-hidden="true"><b></b><span><svg viewBox="0 0 32 32"><use href="#i-play"/></svg>Instant replay &middot; match highlights</span></div>
+
+<!-- 5. PROJECTS -->
+<section class="sec" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <header class="st rv"><span class="kick"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-play"/></svg>Graphic 03 &middot; Match highlights</span><h2 id="work-h">Three highlights, zero disputed</h2></header>
+    <p class="lead rv">Each one has a problem, a build, a toolkit and a result line, the way every good scorecard should.</p>
+    <ul class="grid3" style="margin-top:36px">
+      <!-- EDIT: sample -->
+      <li class="rv">
+        <article class="card">
+          <div class="ptop"><span><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-play"/></svg>Highlight</span><b aria-hidden="true">01</b></div>
+          <div class="pbody">
+            <h3>Service Desk Scorecard</h3>
+            <dl>
+              <dt>The problem</dt><dd>Service requests for home appliances lived in notebooks and memory, so repeat complaints hid in plain sight.</dd>
+              <dt>What I built</dt><dd>An analysis workbook that tracks requests by product and month, flags repeat visits and shows which models keep coming back, in charts a shop owner reads in one glance.</dd>
+            </dl>
+          </div>
+          <ul class="chips" aria-label="Tools used"><li>Excel</li><li>Pivot tables</li><li>Charts</li></ul>
+          <p class="result"><span>Result</span>Won by spotting the pattern.</p>
+          <!-- EDIT: sample -->
+          <div class="links"><a href="#">Full scorecard</a><a href="#">Replay</a></div>
+        </article>
+      </li>
+      <!-- EDIT: sample -->
+      <li class="rv" style="--d:1">
+        <article class="card">
+          <div class="ptop"><span><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-play"/></svg>Highlight</span><b aria-hidden="true">02</b></div>
+          <div class="pbody">
+            <h3>Fine Arts Fest Reel</h3>
+            <dl>
+              <dt>The problem</dt><dd>College fine arts events ended at the last bow, and the energy never left the hall.</dd>
+              <dt>What I built</dt><dd>A short highlight reel cut to the beat, with title cards and thumbnails designed to match the event poster, ready to share the same night.</dd>
+            </dl>
+          </div>
+          <ul class="chips" aria-label="Tools used"><li>Video editing</li><li>Canva</li><li>Beat syncing</li></ul>
+          <p class="result"><span>Result</span>Won by cutting to the beat.</p>
+          <!-- EDIT: sample -->
+          <div class="links"><a href="#">Watch the reel</a><a href="#">Behind the cut</a></div>
+        </article>
+      </li>
+      <!-- EDIT: sample -->
+      <li class="rv" style="--d:2">
+        <article class="card">
+          <div class="ptop"><span><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-play"/></svg>Highlight</span><b aria-hidden="true">03</b></div>
+          <div class="pbody">
+            <h3>Pocket Ledger</h3>
+            <dl>
+              <dt>The problem</dt><dd>Students lose track of small spends (chai, recharge, the odd snack run) until the month-end mystery.</dd>
+              <dt>What I built</dt><dd>An Android app prototype: log an expense in two taps, then see a weekly summary by category.</dd>
+            </dl>
+          </div>
+          <ul class="chips" aria-label="Tools used"><li>Android Studio</li><li>XML layouts</li><li>Local storage</li></ul>
+          <p class="result"><span>Result</span>Won by shipping it.</p>
+          <!-- EDIT: sample -->
+          <div class="links"><a href="#">See the build</a><a href="#">Source</a></div>
+        </article>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<div class="wipe" aria-hidden="true"><b></b><span><svg viewBox="0 0 32 32"><use href="#i-play"/></svg>Instant replay &middot; career graph</span></div>
+
+<!-- 6. JOURNEY -->
+<section class="sec stripe-bg" id="journey" aria-labelledby="j-h">
+  <div class="wrap">
+    <header class="st g rv"><span class="kick"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-graph"/></svg>Graphic 04 &middot; Career graph</span><h2 id="j-h">Season by season</h2></header>
+    <figure class="gcard rv" id="gcard">
+      <figcaption>Form guide: only one direction, and it is up</figcaption>
+      <svg class="graph" viewBox="0 0 640 280" role="img" aria-label="Career graph rising season by season from year one to final year, with higher studies as the next season">
+        <defs><linearGradient id="gfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6f3f" stop-opacity=".3"/><stop offset="1" stop-color="#1f6f3f" stop-opacity="0"/></linearGradient></defs>
+        <g>
+          <polygon points="70,235 210,190 350,140 490,90 490,262 70,262" fill="url(#gfill)"/>
+          <polyline points="70,235 210,190 350,140 490,90" fill="none" stroke="#c8102e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+          <polyline points="490,90 590,58" fill="none" stroke="#c8102e" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/>
+          <g fill="#fff" stroke="#c8102e" stroke-width="4"><circle cx="70" cy="235" r="9"/><circle cx="210" cy="190" r="9"/><circle cx="350" cy="140" r="9"/><circle cx="490" cy="90" r="9"/></g>
+          <circle cx="590" cy="58" r="10" fill="#c8102e"/>
+          <g font-family="Anton,Impact,sans-serif" font-size="27" text-anchor="middle" fill="#13213a"><text x="70" y="212">S1</text><text x="210" y="167">S2</text><text x="350" y="117">S3</text><text x="490" y="67">S4</text></g>
+          <text x="590" y="34" font-family="Anton,Impact,sans-serif" font-size="27" text-anchor="middle" fill="#c8102e">NEXT</text>
+        </g>
+        <rect class="cover" x="0" y="0" width="640" height="280" fill="#fff"/>
+        <g stroke="#13213a" stroke-opacity=".14" stroke-dasharray="6 8"><path d="M0 100H640M0 160H640M0 220H640"/></g>
+        <path d="M0 262H640" stroke="#13213a" stroke-width="3"/>
+      </svg>
+    </figure>
+    <ol class="tl">
+      <li class="rv">
+        <span class="dot" aria-hidden="true">S1</span>
+        <div class="entry"><span class="tag">Education</span><h3>Debut at St. Xavier's</h3><span class="when">Season 1 &middot; B.Com, first year</span><p>Walked into St. Xavier's College (Autonomous), Palayamkottai, took guard and started building an innings.</p></div>
+      </li>
+      <li class="rv">
+        <span class="dot rd" aria-hidden="true">S2</span>
+        <div class="entry"><span class="tag t-ach">Achievement</span><h3>College Fine Arts squad</h3><span class="when">Season 2 &middot; On the cultural side of the ground</span><p>Joined the college Fine Arts team, then took part in many international college competitions and came home with several prizes. Trophy shelf: needs extending.</p></div>
+      </li>
+      <!-- EDIT: sample -->
+      <li class="rv">
+        <span class="dot rd" aria-hidden="true">S2</span>
+        <div class="entry"><span class="tag t-ach">Club role</span><h3>Stage &amp; video crew lead</h3><span class="when">Fine Arts team</span><p>The person who makes sure the show runs on time and the highlight reel exists by midnight.</p></div>
+      </li>
+      <li class="rv">
+        <span class="dot gr" aria-hidden="true">S3</span>
+        <div class="entry"><span class="tag t-int">Internship</span><h3>Pavee Cool Home Appliances</h3><span class="when">Sales and service centre</span>
+          <!-- EDIT: sample -->
+          <p>Played both ends of the counter: selling the product and keeping the promise after the sale. Learned what customers say, what they mean, and why the service desk always knows first.</p></div>
+      </li>
+      <!-- EDIT: sample -->
+      <li class="rv">
+        <span class="dot rd" aria-hidden="true">S3</span>
+        <div class="entry"><span class="tag t-ach">Achievement</span><h3>Event coordinator, department day</h3><span class="when">Leadership</span><p>Ran the schedule, the volunteers and the surprises. Nobody noticed the chaos, which was the whole point.</p></div>
+      </li>
+      <!-- EDIT: sample -->
+      <li class="rv">
+        <span class="dot rd" aria-hidden="true">S3</span>
+        <div class="entry"><span class="tag t-ach">Achievement</span><h3>Best short video, college media fest</h3><span class="when">Video editing</span><p>Proof that a good cut beats a long speech.</p></div>
+      </li>
+      <li class="rv">
+        <span class="dot" aria-hidden="true">S4</span>
+        <div class="entry"><span class="tag">Education</span><h3>Final year, final overs</h3><span class="when">Season 4 &middot; Now</span><p>B.Com, last stretch, running between the wickets with intent and a clear target.</p></div>
+      </li>
+      <li class="rv">
+        <span class="dot rd" aria-hidden="true">NEXT</span>
+        <div class="entry"><span class="tag t-ach">Next season</span><h3>Higher studies</h3><span class="when">Selection pending</span><p>Looking for the next team to join and the next level to play at. Scouts welcome.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<div class="wipe" aria-hidden="true"><b></b><span><svg viewBox="0 0 32 32"><use href="#i-play"/></svg>Instant replay &middot; tea break</span></div>
+
+<!-- 7. BEYOND CODE -->
+<section class="sec" id="beyond" aria-labelledby="b-h">
+  <div class="wrap">
+    <header class="st rv"><span class="kick"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-cup"/></svg>Graphic 05 &middot; Beyond code</span><h2 id="b-h">Tea break</h2></header>
+    <p class="lead rv">Play stops for tea. Hari does not. Here is what he does when nobody is keeping score.</p>
+    <ul class="tea" style="margin-top:36px">
+      <li class="rv"><div class="tcard"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-dance"/></svg><h3>Dance</h3><p>Where the "energetic" in energetic, funny, bold gets its cardio.</p></div></li>
+      <li class="rv" style="--d:1"><div class="tcard"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-cricket"/></svg><h3>Cricket</h3><p>The reason this whole site is dressed as a stadium. No regrets, only run-ups.</p></div></li>
+      <li class="rv" style="--d:2"><div class="tcard"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-music"/></svg><h3>Music</h3><p>Headphones on, world off. The unofficial commentary track.</p></div></li>
+      <li class="rv" style="--d:3"><div class="tcard"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-game"/></svg><h3>Gaming</h3><p>Strategy, reflexes and the occasional "one more match" that is never one.</p></div></li>
+      <li class="rv" style="--d:4"><div class="tcard"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#s-travel"/></svg><h3>Travel</h3><p>New ground, same strike rate: bag packed, eyes up, ready to go.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<div class="wipe" aria-hidden="true"><b></b><span><svg viewBox="0 0 32 32"><use href="#i-play"/></svg>Instant replay &middot; the auction</span></div>
+
+<!-- 8. CONTACT -->
+<section class="sec dark contact" id="contact" aria-labelledby="c-h">
+  <div class="cone a" aria-hidden="true"></div><div class="cone b" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="st rv"><span class="kick"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#i-paddle"/></svg>Graphic 06 &middot; The auction</span><h2 id="c-h">Sign me for your team</h2></header>
+    <div class="cgrid">
+      <div class="pad-wrap rv">
+        <button class="paddle" id="paddle" type="button" aria-pressed="false" aria-label="Raise the auction paddle">
+          <svg class="paddle-svg" viewBox="0 0 260 380" aria-hidden="true">
+            <rect x="112" y="204" width="36" height="166" rx="8" fill="#fff" stroke="#13213a" stroke-width="4"/>
+            <path d="M113 244h34M113 284h34M113 324h34" stroke="#c8102e" stroke-width="10"/>
+            <rect x="14" y="14" width="232" height="200" rx="22" fill="#fff" stroke="#13213a" stroke-width="6"/>
+            <path d="M20 20h220v38H20z" fill="#c8102e"/>
+            <text x="130" y="46" text-anchor="middle" font-family="Barlow,Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="2.500" fill="#fff">THE AUCTION IS OPEN</text>
+            <text x="130" y="168" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="128" fill="#13213a">01</text>
+            <text x="130" y="200" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="24" letter-spacing="3" fill="#c8102e">HARI HARAN</text>
+            <g class="stamp"><rect x="26" y="84" width="208" height="72" fill="#fff" stroke="#c8102e" stroke-width="7"/><text x="130" y="140" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="62" fill="#c8102e" letter-spacing="3">SOLD!</text></g>
+          </svg>
+        </button>
+        <p class="bid" id="bid" aria-live="polite">Tap the paddle to place your bid.</p>
+      </div>
+      <div class="rv" style="--d:1">
+        <p class="lead">The auction is open and the paddle is up. One message and Hari is yours, subject to interviews, paperwork and a very polite negotiation.</p>
+        <div class="clinks">
+          <a class="clink" href="mailto:harisanjay786@gmail.com?subject=Sign%20Hari%20for%20our%20team"><small>Email</small><b>harisanjay786@gmail.com</b></a>
+          <a class="clink" href="https://www.linkedin.com/in/hari-haran-6767b931a?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener"><small>LinkedIn</small><b>Hari Haran, on LinkedIn</b></a>
+          <!-- EDIT: sample -->
+          <a class="clink" href="#"><small>GitHub</small><b>GitHub profile</b></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- 9. FOOTER -->
+<footer class="foot dark" aria-label="Footer">
+  <div class="wrap">
+    <p class="big" aria-hidden="true">Hari Haran</p>
+    <ul aria-label="Footer links">
+      <li><a href="#top">Back to the crease</a></li>
+      <li><a href="#about">Profile</a></li>
+      <li><a href="#skills">Wagon wheel</a></li>
+      <li><a href="#work">Highlights</a></li>
+      <li><a href="#journey">Career</a></li>
+      <li><a href="#contact">Sign me</a></li>
+    </ul>
+    <p class="lost">Lost? You're not out. This is the whole ground, so every road leads back to the <a href="#top">crease</a>.</p>
+    <p class="fine">&copy; <span id="yr">2026</span> Hari Haran &middot; Match report filed with the floodlights on.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  function mod(fn){try{fn()}catch(e){}}
+  var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hero=document.getElementById('top');
+
+  /* Opening + hero start: never trap the page */
+  mod(function(){
+    var intro=document.getElementById('intro'),started=false;
+    function go(){if(started)return;started=true;if(hero)hero.classList.add('go')}
+    function end(){if(intro)intro.classList.add('gone');go()}
+    var skip=document.getElementById('skip');
+    if(skip)skip.addEventListener('click',function(){end();if(hero){hero.setAttribute('tabindex','-1');hero.focus({preventScroll:true})}});
+    if(rm){end()}else{setTimeout(end,2400)}
+    setTimeout(go,3000);
+  });
+
+  mod(function(){document.getElementById('yr').textContent=new Date().getFullYear()});
+
+  /* Crowd bokeh */
+  mod(function(){
+    var g=document.getElementById('bokeh');if(!g)return;
+    var cols=['#ffffff','#ff6b81','#6fd69a','#f4f1e8'],ns='http://www.w3.org/2000/svg',seed=7;
+    function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}
+    for(var i=0;i<48;i++){
+      var c=document.createElementNS(ns,'circle');
+      c.setAttribute('cx',(rnd()*1200).toFixed(0));c.setAttribute('cy',(360+rnd()*230).toFixed(0));
+      c.setAttribute('r',(3+rnd()*9).toFixed(1));c.setAttribute('fill',cols[Math.floor(rnd()*4)]);
+      c.setAttribute('opacity',(.18+rnd()*.4).toFixed(2));
+      if(i%3===0){c.setAttribute('class','tw');c.style.animationDelay=(rnd()*3).toFixed(2)+'s'}
+      g.appendChild(c);
+    }
+  });
+
+  /* Reveal on scroll */
+  mod(function(){
+    var els=[].slice.call(document.querySelectorAll('.rv,.wipe,#wheel,#gcard'));
+    if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.15,rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e)});
+    setTimeout(function(){els.forEach(function(e){if(!e.classList.contains('in')&&e.getBoundingClientRect().top<innerHeight)e.classList.add('in')})},800);
+  });
+
+  /* Scroll progress */
+  mod(function(){
+    var bar=document.getElementById('prog'),t=false;
+    function upd(){t=false;var h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0).toFixed(3)+')'}
+    addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(upd)}},{passive:true});upd();
+  });
+
+  /* Hero parallax */
+  mod(function(){
+    if(rm||!hero)return;
+    var layers=[].slice.call(hero.querySelectorAll('.layer')),tx=0,ty=0,cx=0,cy=0,vis=true,run=false;
+    function frame(){
+      cx+=(tx-cx)*.1;cy+=(ty-cy)*.1;
+      var sy=Math.min(Math.max(scrollY,0),innerHeight);
+      layers.forEach(function(l){var d=parseFloat(l.getAttribute('data-depth'));l.style.transform='translate3d('+(-cx*d*36).toFixed(1)+'px,'+(-cy*d*20+sy*d*.22).toFixed(1)+'px,0)'});
+      if(vis&&(Math.abs(tx-cx)>.001||Math.abs(ty-cy)>.001))requestAnimationFrame(frame);else run=false;
+    }
+    function kick(){if(!run&&vis){run=true;requestAnimationFrame(frame)}}
+    hero.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var b=hero.getBoundingClientRect();tx=(e.clientX-b.left)/b.width-.5;ty=(e.clientY-b.top)/b.height-.5;kick()});
+    hero.addEventListener('pointerleave',function(){tx=ty=0;kick()});
+    addEventListener('scroll',kick,{passive:true});
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting;if(vis)kick()}).observe(hero);
+  });
+
+  /* Signature move: draggable, throwable sticker wall */
+  mod(function(){
+    var wall=document.getElementById('wall');if(!wall)return;
+    var GRAV=.55,REST=.68,zTop=10,W=0,H=0,raf=0,last=0;
+    function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+    var items=[].slice.call(wall.querySelectorAll('.sticker')).map(function(el){
+      return {el:el,x:0,y:0,vx:0,vy:0,r:parseFloat(el.getAttribute('data-r'))||0,vr:0,w:0,h:0,drag:false,hist:[],ox:0,oy:0,fx:+el.getAttribute('data-x'),fy:+el.getAttribute('data-y')};
+    });
+    function place(s){s.el.style.transform='translate3d('+s.x.toFixed(1)+'px,'+s.y.toFixed(1)+'px,0) rotate('+s.r.toFixed(1)+'deg)'}
+    function measure(init){
+      var b=wall.getBoundingClientRect();W=b.width;H=b.height;
+      items.forEach(function(s){
+        s.w=s.el.offsetWidth;s.h=s.el.offsetHeight;
+        if(init){s.x=W*s.fx/100;s.y=H*s.fy/100}
+        s.x=clamp(s.x,0,Math.max(0,W-s.w));s.y=clamp(s.y,0,Math.max(0,H-s.h));
+        if(init)s.el.style.left='0px',s.el.style.top='0px';
+        place(s);
+      });
+    }
+    function tick(t){
+      var dt=Math.min(2,(t-last)/16.67||1);last=t;var moving=false;
+      items.forEach(function(s){
+        if(s.drag){moving=true;return}
+        s.vy+=GRAV*dt;s.x+=s.vx*dt;s.y+=s.vy*dt;s.r+=s.vr*dt;
+        if(s.x<0){s.x=0;s.vx=Math.abs(s.vx)*REST;s.vr*=-.6}
+        else if(s.x>W-s.w){s.x=W-s.w;s.vx=-Math.abs(s.vx)*REST;s.vr*=-.6}
+        if(s.y<0){s.y=0;s.vy=Math.abs(s.vy)*REST}
+        if(s.y>H-s.h){s.y=H-s.h;s.vy=-Math.abs(s.vy)*REST;s.vx*=.94;s.vr*=.85;if(Math.abs(s.vy)<1.6)s.vy=0}
+        s.vx*=Math.pow(.992,dt);
+        if(Math.abs(s.vx)<.06)s.vx=0;
+        if(Math.abs(s.vr)<.06)s.vr=0;
+        if(s.vx||s.vy||s.vr||s.y<H-s.h-.5)moving=true;
+        place(s);
+      });
+      raf=moving?requestAnimationFrame(tick):0;
+    }
+    function start(){if(rm)return;if(!raf){last=performance.now();raf=requestAnimationFrame(tick)}}
+    items.forEach(function(s){
+      var el=s.el;
+      el.addEventListener('pointerdown',function(e){
+        if(e.button>0)return;
+        s.drag=true;el.classList.add('held');el.style.zIndex=++zTop;
+        try{el.setPointerCapture(e.pointerId)}catch(x){}
+        var b=wall.getBoundingClientRect();s.ox=e.clientX-b.left-s.x;s.oy=e.clientY-b.top-s.y;
+        s.vx=s.vy=s.vr=0;s.hist=[{x:e.clientX,y:e.clientY,t:performance.now()}];
+        e.preventDefault();
+      });
+      el.addEventListener('pointermove',function(e){
+        if(!s.drag)return;
+        var b=wall.getBoundingClientRect();
+        s.x=clamp(e.clientX-b.left-s.ox,0,W-s.w);s.y=clamp(e.clientY-b.top-s.oy,0,H-s.h);
+        var n=performance.now();s.hist.push({x:e.clientX,y:e.clientY,t:n});
+        while(s.hist.length>2&&n-s.hist[0].t>120)s.hist.shift();
+        place(s);
+      });
+      function release(){
+        if(!s.drag)return;s.drag=false;el.classList.remove('held');
+        var h=s.hist,a=h[0],z=h[h.length-1],dt=Math.max(16,z.t-a.t);
+        if(rm){s.vx=s.vy=s.vr=0;return}
+        s.vx=clamp((z.x-a.x)/dt*16,-42,42);s.vy=clamp((z.y-a.y)/dt*16,-42,42);s.vr=clamp(s.vx*.35,-14,14);
+        start();
+      }
+      el.addEventListener('pointerup',release);
+      el.addEventListener('pointercancel',release);
+      el.addEventListener('lostpointercapture',release);
+      el.addEventListener('keydown',function(e){
+        var step=28,k=e.key,moved=true;
+        if(k==='ArrowLeft')s.x-=step;else if(k==='ArrowRight')s.x+=step;else if(k==='ArrowUp')s.y-=step;else if(k==='ArrowDown')s.y+=step;
+        else if(k==='Enter'||k===' '){
+          if(!rm){s.vx=(Math.random()<.5?-1:1)*(10+Math.random()*14);s.vy=-(14+Math.random()*12);s.vr=(Math.random()-.5)*18;start()}
+        }else moved=false;
+        if(moved){e.preventDefault();s.x=clamp(s.x,0,W-s.w);s.y=clamp(s.y,0,H-s.h);place(s)}
+      });
+    });
+    measure(true);
+    var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){measure(false);start()},120)});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){measure(false)});
+    setTimeout(function(){
+      if(!rm){items.forEach(function(s,i){s.vy=-(4+i*1.2);s.vx=(i%2?1:-1)*(1+i*.4)});start()}
+    },2600);
+  });
+
+  /* Skills: link legend to wheel */
+  mod(function(){
+    var lis=document.querySelectorAll('.grp li[data-k]');
+    function set(k,on){var s=document.querySelector('.shot[data-k="'+k+'"]');if(s)s.classList.toggle('hl',on)}
+    [].forEach.call(lis,function(li){
+      var k=li.getAttribute('data-k');
+      li.addEventListener('mouseenter',function(){set(k,true)});
+      li.addEventListener('mouseleave',function(){set(k,false)});
+      li.addEventListener('focus',function(){set(k,true)});
+      li.addEventListener('blur',function(){set(k,false)});
+    });
+  });
+
+  /* Contact: the auction paddle */
+  mod(function(){
+    var p=document.getElementById('paddle'),bid=document.getElementById('bid');if(!p)return;
+    p.addEventListener('click',function(){
+      var on=!p.classList.contains('raised');
+      p.classList.toggle('raised',on);p.setAttribute('aria-pressed',on?'true':'false');
+      bid.textContent=on?'Sold! To the recruiter with excellent taste. Email or LinkedIn below seals the deal.':'Paddle down. The bidding window is still open.';
+    });
+  });
+})();
+</script>
+</body>
+</html>
